@@ -1,6 +1,8 @@
 ### 1.0.6
 
-Various small improvements
+
+* Rename the include guards in the generated reflect headers from ``_mulle_fifo_*`` to ``_mulle_multififo_*`` so they no longer clash with mulle-fifo
+* Raise the minimum required mulle-allocator version to 9.1.0 and mulle-thread to 4.11.1
 
 ### 1.0.5
 
