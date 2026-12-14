@@ -9,6 +9,7 @@
       user="mulle-concurrent";
       repo="mulle-multififo";
       homepage="https://github.com/mulle-concurrent/mulle-multififo";
+      version="1.0.7";
       license="BSD-3-Clause";
    };
    dependencies =
