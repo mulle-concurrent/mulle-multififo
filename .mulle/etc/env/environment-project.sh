@@ -20,7 +20,7 @@ export PROJECT_NAME="mulle-multififo"
 #
 #
 #
-export PROJECT_IDENTIFIER="mulle_fifo"
+export PROJECT_IDENTIFIER="mulle_multififo"
 
 
 #
